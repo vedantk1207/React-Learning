@@ -4,6 +4,7 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+//darkMode is IMPORTANT to use darkMode switching
   darkMode: "class",
   theme: {
     extend: {},
